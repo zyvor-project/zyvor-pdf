@@ -1,0 +1,13 @@
+{
+  "name": "zyvor-pdf",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Export novel dari WTR-Lab menjadi PDF novel A5 aesthetic — search, detail, glossary resolver, translate multi-bahasa",
+  "main": "zyvor-pdf.mjs",
+  "scripts": { "start": "node zyvor-pdf.mjs" },
+  "author": "zyvor-project",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}
